@@ -1,0 +1,6 @@
+history.csv
+*.csv.tmp
+snapshot.local.json
+__pycache__/
+.env
+*.key
